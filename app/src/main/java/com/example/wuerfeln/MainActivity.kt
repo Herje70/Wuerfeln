@@ -1,4 +1,4 @@
-package com.example.dicegame10000
+package com.example.wuerfeln
 
 import android.content.Context
 import android.os.Bundle
@@ -31,7 +31,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.text.input.ImeAction
-import com.example.dicegame10000.ui.theme.Dicegame10000Theme
+import com.example.wuerfeln.ui.theme.WuerfelnTheme
 import java.text.SimpleDateFormat
 import java.util.*
 import kotlinx.coroutines.delay
@@ -57,7 +57,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            Dicegame10000Theme {
+            WuerfelnTheme {
                 Surface(
                     modifier = Modifier.fillMaxSize().systemBarsPadding(),
                     color = MaterialTheme.colorScheme.background,

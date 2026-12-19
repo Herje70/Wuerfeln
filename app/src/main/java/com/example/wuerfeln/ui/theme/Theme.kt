@@ -1,4 +1,4 @@
-package com.example.dicegame10000.ui.theme
+package com.example.wuerfeln.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -23,7 +23,7 @@ private val LightColorScheme = lightColorScheme(
 )
 
 @Composable
-fun Dicegame10000Theme(
+fun WuerfelnTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = true,

@@ -1,4 +1,4 @@
-package com.example.dicegame10000
+package com.example.wuerfeln
 
 import kotlin.random.Random
 

@@ -1,9 +1,9 @@
-package com.example.dicegame10000
+package com.example.wuerfeln
 
 import org.junit.Assert.*
 import org.junit.Test
 
-class Dicegame10000UnitTest {
+class WuerfelnUnitTest {
 
     @Test
     fun testTargetScoreIs1000() {
