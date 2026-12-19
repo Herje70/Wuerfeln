@@ -5,7 +5,7 @@ plugins {
 
 android {
     // ... rest same
-    namespace = "com.example.dicegame10000"
+    namespace = "com.example.wuerfeln"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -13,7 +13,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.dicegame10000"
+        applicationId = "com.example.wuerfeln"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
